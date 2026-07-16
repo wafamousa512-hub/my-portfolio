@@ -1,0 +1,165 @@
+/* General */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+    color:#333;
+}
+
+/* Header */
+
+header{
+    background:#7600bc;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    position:sticky;
+    top:0;
+}
+
+/* Name */
+
+.profile_name{
+    font-size:28px;
+    font-weight:bold;
+}
+
+/* Navigation */
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:18px;
+    transition:.3s;
+}
+
+/* المطلوب في المشروع:
+   يصبح الخط غامق وتحته خط عند المرور بالماوس */
+
+nav a:hover{
+    font-weight:bold;
+    text-decoration:underline;
+}
+
+/* About */
+
+#about-me{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    padding:60px;
+    background:white;
+}
+
+#about-me img{
+    width:220px;
+    border-radius:50%;
+}
+
+#about-me h1{
+    color:#7600bc;
+    margin-bottom:15px;
+}
+
+#about-me p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* Skills */
+
+#skills{
+    padding:60px;
+}
+
+#skills h2{
+    color:#7600bc;
+    margin-bottom:30px;
+}
+
+.skills-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.skill{
+    width:180px;
+    background:white;
+    border-radius:10px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+.skill img{
+    width:70px;
+    margin-bottom:15px;
+}
+
+/* Projects */
+
+#projects{
+    padding:60px;
+    background:white;
+}
+
+#projects h2{
+    color:#7600bc;
+    margin-bottom:25px;
+}
+
+#projects li{
+    margin-bottom:20px;
+    font-size:18px;
+}
+
+/* Recommendations */
+
+#recommendations{
+    padding:60px;
+}
+
+#recommendations h2{
+    color:#7600bc;
+    margin-bottom:25px;
+}
+
+.recommendation{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 0 8px rgba(0,0,0,.1);
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    margin-bottom:15px;
+}
+
+button{
+    background:#7600bc;
+    color:white;
+    padding:12px 25px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#5b0094;
+}
